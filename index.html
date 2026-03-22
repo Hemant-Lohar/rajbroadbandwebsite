@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Raj Broadband | Connectivity Redefined</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed-variant": "#7f2b00",
+                        "surface-tint": "#a63b00",
+                        "outline": "#8d7166",
+                        "on-tertiary-container": "#002b52",
+                        "on-background": "#191c1e",
+                        "surface-container-low": "#f2f4f6",
+                        "on-tertiary-fixed-variant": "#004883",
+                        "background": "#f7f9fb",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#31476b",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#d6e3ff",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "tertiary": "#0060ab",
+                        "on-surface": "#191c1e",
+                        "on-secondary-container": "#445a7f",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e5",
+                        "primary": "#a63b00",
+                        "secondary": "#495f84",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-container-high": "#e6e8ea",
+                        "on-primary-container": "#4f1800",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#ffb599",
+                        "on-tertiary-fixed": "#001c39",
+                        "tertiary-container": "#1793ff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d3e3ff",
+                        "secondary-container": "#bcd2fe",
+                        "surface-container": "#eceef0",
+                        "tertiary-fixed-dim": "#a3c9ff",
+                        "secondary-fixed-dim": "#b1c7f2",
+                        "on-surface-variant": "#594138",
+                        "inverse-surface": "#2d3133",
+                        "primary-fixed": "#ffdbce",
+                        "on-primary-fixed": "#370e00",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e0e3e5",
+                        "outline-variant": "#e1bfb3",
+                        "primary-container": "#f26522",
+                        "on-secondary-fixed": "#001b3d",
+                        "inverse-primary": "#ffb599",
+                        "surface-dim": "#d8dadc",
+                        "surface-bright": "#f7f9fb"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #a63b00, #f26522);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #a63b00, #f26522);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/60 dark:bg-slate-900/60 backdrop-blur-2xl shadow-[0_20px_40px_rgba(25,28,30,0.06)]">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-500 scale-95 active:scale-90 transition-transform cursor-pointer">menu</span>
+<span class="text-xl font-black text-orange-600 dark:text-orange-500 tracking-tighter font-['Manrope']">RAJ BROADBAND</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-orange-600 dark:text-orange-400 font-bold border-b-2 border-orange-500 transition-colors duration-300" href="#">Home</a>
+<a class="text-slate-700 dark:text-slate-300 font-medium hover:text-orange-500 transition-colors duration-300" href="#plans">Plans</a>
+<a class="text-slate-700 dark:text-slate-300 font-medium hover:text-orange-500 transition-colors duration-300" href="#services">OTT</a>
+<a class="text-slate-700 dark:text-slate-300 font-medium hover:text-orange-500 transition-colors duration-300" href="#contact">Contact</a>
+</nav>
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-500 scale-95 active:scale-90 transition-transform cursor-pointer">account_circle</span>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center px-6 overflow-hidden">
+<div class="max-w-7xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
+<div class="z-10 order-2 md:order-1">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest uppercase mb-6">Ultra-Fast Connectivity</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tight text-on-surface mb-6 leading-[1.1]">
+                        Superfast <span class="text-gradient">Fiber</span> Broadband
+                    </h1>
+<p class="text-lg text-on-surface-variant mb-10 max-w-md leading-relaxed">
+                        Experience the next generation of internet. Reliable, high-speed fiber-to-the-home connectivity for seamless streaming, gaming, and working.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="btn-gradient text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all" href="#plans">View Plans</a>
+<a class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-full font-bold hover:bg-surface-container-high transition-all" href="#contact">Check Coverage</a>
+</div>
+</div>
+<div class="relative order-1 md:order-2">
+<div class="aspect-square rounded-lg overflow-hidden glass-card p-4 rotate-3 hover:rotate-0 transition-transform duration-500">
+<img alt="Minimalist, high-quality, modern fiber optic cables glowing with blue and orange light" class="w-full h-full object-cover rounded-lg" data-alt="Modern fiber optic cables glowing with blue and orange light, high-speed internet concept" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxQ5SHol_vXd1mv3eswRyiYqFCxfTjye1BMbp1YTkId4nwqMTg1bka1tRQfAJquVu33f_mWxuCSTOyxl3PS57C1YDg2Xiwl6UQxSbBqxdjqwAf548Cp19OV_bFV3adxjdegROnTDjJnKGjSxZD-MZ78qmUQ3nYljtewTlfE4bSLy3hn0mZ5yYo1LA7PIhSMMpa7g027CdkT6zjonFmUg_mGY_dU7Ro9HkCau3h39YKv-W3StoAk8JAzkYcPotRQSfzZBwZI7cRhqgm"/>
+</div>
+<!-- Decorative Floating Element -->
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-lg shadow-xl hidden lg:block">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">speed</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-bold uppercase tracking-wider">Top Speed</p>
+<p class="text-xl font-black text-on-surface">1 Gbps</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Accent -->
+<div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-gradient-to-l from-primary-fixed/30 to-transparent blur-3xl"></div>
+</section>
+<!-- Plans Grid -->
+<section class="py-24 px-6 bg-surface-container-low" id="plans">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl font-extrabold mb-4">Unlimited Fiber Plans</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Choose the perfect speed for your lifestyle. No hidden costs, just pure performance.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Plan 15 Mbps -->
+<div class="glass-card p-8 rounded-lg flex flex-col items-center text-center hover:shadow-2xl transition-all border border-white/20">
+<span class="text-sm font-bold text-secondary mb-2">Basic</span>
+<div class="text-4xl font-black mb-1">15</div>
+<div class="text-xs font-bold text-on-surface-variant tracking-widest uppercase mb-6">Mbps</div>
+<ul class="text-sm text-on-surface-variant space-y-3 mb-8 w-full">
+<li>Unlimited Data</li>
+<li>24/7 Support</li>
+</ul>
+<button class="w-full py-3 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">Select</button>
+</div>
+<!-- Plan 30 Mbps -->
+<div class="glass-card p-8 rounded-lg flex flex-col items-center text-center hover:shadow-2xl transition-all border border-white/20">
+<span class="text-sm font-bold text-secondary mb-2">Essential</span>
+<div class="text-4xl font-black mb-1">30</div>
+<div class="text-xs font-bold text-on-surface-variant tracking-widest uppercase mb-6">Mbps</div>
+<ul class="text-sm text-on-surface-variant space-y-3 mb-8 w-full">
+<li>HD Streaming</li>
+<li>No Lag</li>
+</ul>
+<button class="w-full py-3 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">Select</button>
+</div>
+<!-- Plan 50 Mbps (Popular) -->
+<div class="glass-card p-8 rounded-lg flex flex-col items-center text-center hover:shadow-2xl transition-all relative border-2 border-primary/30">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] font-black tracking-widest uppercase px-4 py-1 rounded-full">Most Popular</div>
+<span class="text-sm font-bold text-secondary mb-2">Power</span>
+<div class="text-4xl font-black mb-1">50</div>
+<div class="text-xs font-bold text-on-surface-variant tracking-widest uppercase mb-6">Mbps</div>
+<ul class="text-sm text-on-surface-variant space-y-3 mb-8 w-full">
+<li>4K Streaming</li>
+<li>Multi-Device</li>
+</ul>
+<button class="w-full py-3 rounded-full btn-gradient text-white font-bold hover:scale-105 transition-all">Select</button>
+</div>
+<!-- Plan 100 Mbps -->
+<div class="glass-card p-8 rounded-lg flex flex-col items-center text-center hover:shadow-2xl transition-all border border-white/20">
+<span class="text-sm font-bold text-secondary mb-2">Ultra</span>
+<div class="text-4xl font-black mb-1">100</div>
+<div class="text-xs font-bold text-on-surface-variant tracking-widest uppercase mb-6">Mbps</div>
+<ul class="text-sm text-on-surface-variant space-y-3 mb-8 w-full">
+<li>Heavy Gaming</li>
+<li>Fast Uploads</li>
+</ul>
+<button class="w-full py-3 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">Select</button>
+</div>
+<!-- Plan 150 Mbps -->
+<div class="glass-card p-8 rounded-lg flex flex-col items-center text-center hover:shadow-2xl transition-all border border-white/20">
+<span class="text-sm font-bold text-secondary mb-2">Premium</span>
+<div class="text-4xl font-black mb-1">150</div>
+<div class="text-xs font-bold text-on-surface-variant tracking-widest uppercase mb-6">Mbps</div>
+<ul class="text-sm text-on-surface-variant space-y-3 mb-8 w-full">
+<li>Pro Work-From-Home</li>
+<li>Priority Data</li>
+</ul>
+<button class="w-full py-3 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">Select</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Grid Style) -->
+<section class="py-24 px-6" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="md:col-span-2 glass-card rounded-lg overflow-hidden relative min-h-[400px] flex flex-col justify-end p-10 group">
+<img alt="Immersive Entertainment" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-20" data-alt="Cinematic home theater screen showing colorful content" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc0ogomX9GuH4WI3CALscsWCcTLiXqIqd4iv7maWOnNz0JNGTh0-BNPsCEiVxiknbWnNO9etw1pAED-1GkWVyNO2UAVun4GdxgRSH932xxSSYkHDZr-mpyh_GKI2YUoZ02ithapLqxrebnoqNjinBsnrv1FpvTAPnClrzdPQSyqs06oZhEOm5UvDN6tqG2xWBAEQnOhBfdeF3R2igJKLGjYgnSicrUBWvmlXgB8PnHLlFIT6pKHV4NYKYVryJ9ah2K18wK0XNT1T5Q"/>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">live_tv</span>
+<h3 class="font-headline text-3xl font-black mb-4">IPTV Experience</h3>
+<p class="text-on-surface-variant mb-6 max-w-md">1000+ Channels including HD and local favorites. No Set-top box required. Just connect and enjoy instant clarity.</p>
+<div class="flex gap-4">
+<span class="bg-secondary-container px-3 py-1 rounded-full text-xs font-bold">4K READY</span>
+<span class="bg-secondary-container px-3 py-1 rounded-full text-xs font-bold">ZERO BUFFER</span>
+</div>
+</div>
+</div>
+<div class="glass-card rounded-lg p-10 flex flex-col justify-center items-center text-center border-t-4 border-orange-500">
+<span class="material-symbols-outlined text-primary text-6xl mb-6">movie</span>
+<h3 class="font-headline text-2xl font-black mb-4">Premium OTT</h3>
+<p class="text-on-surface-variant mb-8">Get bundled subscriptions for Netflix, Disney+ Hotstar, and more with our specialized plans.</p>
+<div class="flex flex-wrap justify-center gap-4 grayscale opacity-60">
+<!-- Placeholder Logo Badges -->
+<div class="w-12 h-12 rounded-lg bg-surface-container-high"></div>
+<div class="w-12 h-12 rounded-lg bg-surface-container-high"></div>
+<div class="w-12 h-12 rounded-lg bg-surface-container-high"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Raj Broadband -->
+<section class="py-24 px-6 bg-slate-900 text-white overflow-hidden relative">
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold mb-12">Why Choose <span class="text-orange-500">Raj Broadband</span>?</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<div class="w-12 h-12 shrink-0 rounded-full bg-orange-600/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-500">verified</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">99.9% Uptime Reliable</h4>
+<p class="text-slate-400">Our redundant fiber rings ensure your connection never drops when you need it most.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 shrink-0 rounded-full bg-orange-600/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-500">router</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Fiber-to-the-Home (FTTH)</h4>
+<p class="text-slate-400">Direct fiber termination in your house for unparalleled speeds and stability.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 shrink-0 rounded-full bg-orange-600/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-500">nest_remote</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">No Set-top Box Needed</h4>
+<p class="text-slate-400">Smart connectivity that integrates directly with your smart devices and IPTV apps.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-gradient-to-tr from-orange-600 to-orange-400 rounded-full blur-[100px] opacity-20 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+<img alt="Fiber optic cables glowing" class="rounded-lg shadow-2xl relative z-10" data-alt="Glowing blue and orange fiber optic cable strands" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuP7RJDsFhhrjIAIrkZkVwzKB-wbWQ1PGnJGDjvT3d5NzK3X2ChZpRGIbknY9og59sZJnYMe2NyjRBBzS2jp_BqwRdq9t6puPm2-0lVYBn8Lrq9dfwNvX5WgNZ-tgTtzStjeGnefNQqqLpRQlS9pLTvh678axlRa71SgnHZkm6jMN5euOsIkb8_ZshzSmDTe3KZPzTcZcB2NaGuEFM1EW-v0PXLXxxOsQTk8j05q4RtDlZxkSzPgXe7owQ7dYkHXkStuccaNtXMeL5"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Area Support & Contact -->
+<section class="py-24 px-6" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="glass-card rounded-lg p-12 grid md:grid-cols-2 gap-12 border border-white/40 shadow-xl">
+<div>
+<h2 class="font-headline text-3xl font-black mb-6">Serving Local Communities</h2>
+<p class="text-on-surface-variant mb-10">We are expanding rapidly. Currently providing full fiber support in these major hubs:</p>
+<div class="flex flex-wrap gap-4 mb-12">
+<span class="px-6 py-3 rounded-full bg-surface-container-high font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span> Peth
+                            </span>
+<span class="px-6 py-3 rounded-full bg-surface-container-high font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span> Mahadewadi
+                            </span>
+<span class="px-6 py-3 rounded-full bg-surface-container-high font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span> Manikwadi
+                            </span>
+</div>
+<div class="h-64 rounded-lg bg-surface-container overflow-hidden">
+<img alt="Map location" class="w-full h-full object-cover opacity-50 grayscale" data-location="Maharashtra, India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg4Z-OEmCdOZxyQ2SsvcTedUU7__k8hKRGH9bIEaV8US0SDIU_HhL92__y30AvHzw5j8fUYswIyva_NEe_ggqzrwbFa56a-XoMV2-YhtD152WaT9NMT9SrgHw_XK9hvcSQ-HgFSaejHWlSRsE3Cj3vFmxnVu5ZJJxy6KXbVU1_C95Ycrq56gWyGZASYyl3kkitB6uKi61P0VVmdvzqUN-CqgXYoxtDLPgGqpqQzA3CNGHuPMMehSuVL7fGLJNvdAYYsKWaW5Bm2ecK"/>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="bg-primary/5 rounded-lg p-8 border border-primary/10">
+<h3 class="font-headline text-2xl font-black mb-8">Ready to Connect?</h3>
+<div class="space-y-6">
+<a class="flex items-center gap-6 p-6 glass-card rounded-lg hover:bg-white transition-all group" href="https://wa.me/8484003060">
+<div class="w-14 h-14 rounded-full bg-green-500/10 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">WhatsApp Us</p>
+<p class="text-xl font-black text-on-surface group-hover:text-primary transition-colors">8484003060</p>
+</div>
+</a>
+<a class="flex items-center gap-6 p-6 glass-card rounded-lg hover:bg-white transition-all group" href="tel:9890394891">
+<div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Call Support</p>
+<p class="text-xl font-black text-on-surface group-hover:text-primary transition-colors">9890394891</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 w-full pt-16 pb-24 shadow-none">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-8 max-w-7xl mx-auto">
+<div>
+<h4 class="text-lg font-black text-slate-900 dark:text-white mb-6">RAJ BROADBAND</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                    Pioneering digital inclusion through cutting-edge fiber technology and customer-first service architecture.
+                </p>
+</div>
+<div>
+<h5 class="font-bold mb-6 text-on-surface">Service Areas</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 transition-all text-sm" href="#">Peth</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 transition-all text-sm" href="#">Mahadewadi</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 transition-all text-sm" href="#">Manikwadi</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-6 text-on-surface">Quick Links</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 transition-all text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 transition-all text-sm" href="tel:9890394891">9890394891</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 transition-all text-sm" href="tel:8484003060">8484003060</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm">© 2026 Raj Broadband. Connectivity Redefined.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-3xl rounded-t-3xl z-50 shadow-[0_-10px_30px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center bg-orange-600 text-white rounded-2xl px-4 py-1.5 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 active:scale-95 transition-transform duration-150" href="#plans">
+<span class="material-symbols-outlined">wifi_tethering</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Plans</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 active:scale-95 transition-transform duration-150" href="#services">
+<span class="material-symbols-outlined">live_tv</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">OTT</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 active:scale-95 transition-transform duration-150" href="#contact">
+<span class="material-symbols-outlined">headset_mic</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Support</span>
+</a>
+</nav>
+</body></html>
